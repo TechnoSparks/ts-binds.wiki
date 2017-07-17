@@ -43,4 +43,4 @@ Or you can just reboot.
 ## Troubleshooting
 Please inspect the log file generated in your internal storage with the file name `ts-binds.log` to have an insight of what is going on when expected folder couple doesn't work.
 
-You might also want to check the [Troubleshooting]() page.
+You might also want to check the [Troubleshooting](Troubleshooting) page.
