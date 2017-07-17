@@ -33,6 +33,8 @@ If you are intending to create a folder couple that doesn't involve between inte
 folderbind overwriteSystem /data/myOwnFolder /system/app/Something
 ```
 
+Although against the semantic meaning of a “folder couple”, you could also bind two different files together with the very same syntax.
+
 ## Apply changes
 To apply your changes without rebooting, open a terminal emulator and run `su -c tsbinds reinit`. This basically re-run the shell script that is supposed to be run during boot-up.
 
