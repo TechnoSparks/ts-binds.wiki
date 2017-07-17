@@ -13,6 +13,9 @@ folderbind aGame $int/../obb/net.agame $sd/Android/obb/net.agame
 
 It is unclear why one must use the path of `/data/media/obb` although `mount -o bind` permits binding shared mount spaces.
 
+## Can I merge folders instead of mirroring them?
+No. ts-binds work by using a simple option from an available binary on your OS. “binding” a folder mirrors the contents, not merge them. Although ts-binds runs on Magisk, it doesn't necessarily means it can do what Magisk does (Magic Mount).
+
 ## Something doesn't work
 Please create an issue and give as many information as possible on the matter. Information-deprived issues will not be entertained.
 
