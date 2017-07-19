@@ -44,17 +44,17 @@ Note that this will hide the destination file (in this example `/system/etc/host
 
 Also if you are going to use this “systemless” hosts method, it is recommended to turn off the “systemless hosts support” in Magisk Manager Settings to avoid conflicts.
 
-## Handling Media Storage Duplicates
-By default, Android indexes media if the folder or file is not hidden, or if a directory do not contain a `.nomedia` file. If you bind two different folders of which have any properties mentioned, you will end up with a duplicating content if viewed via a Gallery.
-
-There is no fix to this as of now, but you can workaround this issue by simply implementing the said properties. You may either hide the destination folder by appending a dot (.) in front of the folder's name, or simply add a `.nomedia` file and end up both directories unindexed.
-
 ## Apply changes
 To apply your changes without rebooting, open a terminal emulator and run `su -c tsbinds reinit`. This basically re-run the shell script that is supposed to be run during boot-up.
 
 Alternatively you can also use this longer shell one liner: `su -c tsbinds update; su -c tsbinds bind all`
 
 Or you can just reboot.
+
+## Handling Media Storage Duplicates
+By default, Android indexes media if the folder or file is not hidden, or if a directory do not contain a `.nomedia` file. If you bind two different folders of which have any properties mentioned, you will end up with a duplicating content if viewed via a Gallery.
+
+There is no fix to this as of now, but you can workaround this issue by simply implementing the said properties. You may either hide the destination folder by appending a dot (.) in front of the folder's name, or simply add a `.nomedia` file and end up both directories unindexed.
 
 ## Troubleshooting
 Please inspect the log file generated in your internal storage with the file name `ts-binds.log` to have an insight of what is going on when expected folder couple doesn't work.
